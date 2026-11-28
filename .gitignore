@@ -1,0 +1,17 @@
+# Fichiers generes par le programme (resultats de compression)
+fichier_bin/
+fichier_restaure/
+__pycache__/
+*.pyc
+
+# Fichiers de test volumineux (media)
+test/*.mp4
+test/*.wav
+test/*.flac
+test/*.jpg
+test/*.png
+*.bin
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
